@@ -21,4 +21,4 @@ Welcome to the projectForTeamDev wiki!
 
 # Use case диаграмма и диаграмма компонентов
 ## Use case
-![Use case diagram](https://drive.google.com/open?id=11rBKFpszwSxEW0PhubooEg_u4XfsvJLW)
+![use_case_practice_v1](https://user-images.githubusercontent.com/22523344/61023486-64bccd80-a3d4-11e9-989a-526c1fb89157.jpg)
