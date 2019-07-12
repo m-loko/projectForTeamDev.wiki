@@ -21,3 +21,6 @@
 # Use case диаграмма и диаграмма компонентов
 ## Use case
 ![use_case_practice_v1](https://user-images.githubusercontent.com/22523344/61023486-64bccd80-a3d4-11e9-989a-526c1fb89157.jpg)
+## Диаграмма компонентов
+Находится в разработке, пока что выложен предварительный вариант
+![component_diagram_practice_v1](https://user-images.githubusercontent.com/22523344/61099577-043d9700-a48d-11e9-8dbb-9b2fdefe2b4f.jpg)
